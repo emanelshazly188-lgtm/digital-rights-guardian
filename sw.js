@@ -1,4 +1,4 @@
-const CACHE_NAME = 'drg-pwa-v2';
+const CACHE_NAME = 'drg-pwa-v3';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './assets/favicon.png'];
 
 self.addEventListener('install', (event) => {
